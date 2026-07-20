@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@sentry/react": "^10.50.0",
-    "axios": "^1.10.0",
+    "axios": "^1.18.0",
     "bootstrap": "^5.3.7",
     "react": "^19.1.0",
     "react-datepicker": "^8.4.0",
